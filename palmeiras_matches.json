@@ -32,13 +32,13 @@
     "id": "5317",
     "time_casa": "Grêmio",
     "urlImgMandante": "https://palmeiras.com.br/wp-content/uploads/2019/09/gremio.png",
-    "placar_casa": "",
-    "placar_visitante": "",
-    "habilitaBotao": "S",
+    "placar_casa": "1",
+    "placar_visitante": "2",
+    "habilitaBotao": "N",
     "time_visitante": "Palmeiras",
     "urlImgVisitante": "https://palmeiras.com.br/wp-content/uploads/2019/08/logo-palmeiras-80-teste-2.png",
     "data_jogo": "06/12",
-    "data_jogo_hide": 1,
+    "data_jogo_hide": 0,
     "rodada": "Final",
     "hora": "16H00",
     "hora_alt": "",
@@ -74,9 +74,15 @@
     "hora1": "14:00",
     "estadio": "Jassim Bin Hamad",
     "campeonato": "Copa Intercontinental da FIFA 2026",
-    "excecao": "",
-    "link": "N",
-    "arrLinkTV": "",
+    "excecao": "TV Globo, SporTV, Globoplay, getv e CazéTV",
+    "link": "S",
+    "arrLinkTV": [
+      {
+        "id": "2408",
+        "title": "TV",
+        "thumbnail": "https://palmeiras.com.br/wp-content/uploads/2019/05/tv-icone.png"
+      }
+    ],
     "penaltis_mandante": "",
     "penaltis_visitante": ""
   },
