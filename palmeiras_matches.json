@@ -124,17 +124,23 @@
     "habilitaBotao": "S",
     "time_visitante": "Palmeiras",
     "urlImgVisitante": "https://palmeiras.com.br/wp-content/uploads/2019/08/logo-palmeiras-80-teste-2.png",
-    "data_jogo": "10/01",
+    "data_jogo": "09/01",
     "data_jogo_hide": 1,
     "rodada": "1ª rodada",
-    "hora": "00H00",
+    "hora": "20H30",
     "hora_alt": "",
-    "hora1": "00:00",
-    "estadio": null,
+    "hora1": "20:30",
+    "estadio": "Arena Capivari",
     "campeonato": "Paulista",
-    "excecao": "",
-    "link": "N",
-    "arrLinkTV": "",
+    "excecao": "Record, CazéTV e HBO Max",
+    "link": "S",
+    "arrLinkTV": [
+      {
+        "id": "2408",
+        "title": "TV",
+        "thumbnail": "https://palmeiras.com.br/wp-content/uploads/2019/05/tv-icone.png"
+      }
+    ],
     "penaltis_mandante": "",
     "penaltis_visitante": ""
   },
@@ -150,14 +156,20 @@
     "data_jogo": "13/01",
     "data_jogo_hide": 1,
     "rodada": "2ª rodada",
-    "hora": "00H00",
+    "hora": "19H30",
     "hora_alt": "",
-    "hora1": "00:00",
-    "estadio": null,
+    "hora1": "19:30",
+    "estadio": "Nubank Parque",
     "campeonato": "Paulista",
-    "excecao": "",
-    "link": "N",
-    "arrLinkTV": "",
+    "excecao": "Record, CazéTV e HBO Max",
+    "link": "S",
+    "arrLinkTV": [
+      {
+        "id": "2408",
+        "title": "TV",
+        "thumbnail": "https://palmeiras.com.br/wp-content/uploads/2019/05/tv-icone.png"
+      }
+    ],
     "penaltis_mandante": "",
     "penaltis_visitante": ""
   },
@@ -173,14 +185,20 @@
     "data_jogo": "17/01",
     "data_jogo_hide": 1,
     "rodada": "3ª rodada",
-    "hora": "00H00",
+    "hora": "20H30",
     "hora_alt": "",
-    "hora1": "00:00",
-    "estadio": null,
+    "hora1": "20:30",
+    "estadio": "Ítalo Mário Limongi",
     "campeonato": "Paulista",
-    "excecao": "",
-    "link": "N",
-    "arrLinkTV": "",
+    "excecao": "Record, CazéTV e HBO Max",
+    "link": "S",
+    "arrLinkTV": [
+      {
+        "id": "2408",
+        "title": "TV",
+        "thumbnail": "https://palmeiras.com.br/wp-content/uploads/2019/05/tv-icone.png"
+      }
+    ],
     "penaltis_mandante": "",
     "penaltis_visitante": ""
   },
@@ -193,17 +211,23 @@
     "habilitaBotao": "S",
     "time_visitante": "Palmeiras",
     "urlImgVisitante": "https://palmeiras.com.br/wp-content/uploads/2019/08/logo-palmeiras-80-teste-2.png",
-    "data_jogo": "20/01",
+    "data_jogo": "21/01",
     "data_jogo_hide": 1,
     "rodada": "4ª rodada",
-    "hora": "00H00",
+    "hora": "19H30",
     "hora_alt": "",
-    "hora1": "00:00",
-    "estadio": null,
+    "hora1": "19:30",
+    "estadio": "Brinco de Ouro",
     "campeonato": "Paulista",
-    "excecao": "",
-    "link": "N",
-    "arrLinkTV": "",
+    "excecao": "Record, CazéTV e HBO Max",
+    "link": "S",
+    "arrLinkTV": [
+      {
+        "id": "2408",
+        "title": "TV",
+        "thumbnail": "https://palmeiras.com.br/wp-content/uploads/2019/05/tv-icone.png"
+      }
+    ],
     "penaltis_mandante": "",
     "penaltis_visitante": ""
   },
@@ -222,11 +246,17 @@
     "hora": "00H00",
     "hora_alt": "",
     "hora1": "00:00",
-    "estadio": null,
+    "estadio": "Nubank Parque",
     "campeonato": "Paulista",
-    "excecao": "",
-    "link": "N",
-    "arrLinkTV": "",
+    "excecao": "TNT e HBO Max",
+    "link": "S",
+    "arrLinkTV": [
+      {
+        "id": "2408",
+        "title": "TV",
+        "thumbnail": "https://palmeiras.com.br/wp-content/uploads/2019/05/tv-icone.png"
+      }
+    ],
     "penaltis_mandante": "",
     "penaltis_visitante": ""
   },
@@ -242,14 +272,20 @@
     "data_jogo": "24/01",
     "data_jogo_hide": 1,
     "rodada": "Final",
-    "hora": "00H00",
+    "hora": "16H00",
     "hora_alt": "",
-    "hora1": "00:00",
-    "estadio": null,
+    "hora1": "16:00",
+    "estadio": "Mané Garrincha",
     "campeonato": "Supercopa Rei 2027",
-    "excecao": "",
-    "link": "N",
-    "arrLinkTV": "",
+    "excecao": "Globo, SporTV, getv e Premiere\r\n",
+    "link": "S",
+    "arrLinkTV": [
+      {
+        "id": "2408",
+        "title": "TV",
+        "thumbnail": "https://palmeiras.com.br/wp-content/uploads/2019/05/tv-icone.png"
+      }
+    ],
     "penaltis_mandante": "",
     "penaltis_visitante": ""
   },
@@ -288,14 +324,20 @@
     "data_jogo": "31/01",
     "data_jogo_hide": 1,
     "rodada": "6ª rodada",
-    "hora": "00H00",
+    "hora": "16H00",
     "hora_alt": "",
-    "hora1": "00:00",
-    "estadio": null,
+    "hora1": "16:00",
+    "estadio": "Nubank Parque",
     "campeonato": "Paulista",
-    "excecao": "",
-    "link": "N",
-    "arrLinkTV": "",
+    "excecao": "TNT e HBO Max",
+    "link": "S",
+    "arrLinkTV": [
+      {
+        "id": "2408",
+        "title": "TV",
+        "thumbnail": "https://palmeiras.com.br/wp-content/uploads/2019/05/tv-icone.png"
+      }
+    ],
     "penaltis_mandante": "",
     "penaltis_visitante": ""
   }
